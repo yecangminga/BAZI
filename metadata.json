@@ -1,0 +1,5 @@
+{
+  "name": "智能八字排盘",
+  "description": "结合传统四柱排盘逻辑，智能生成专属八字命盘，提供五行、十神、日主与基础命理分析。",
+  "requestFramePermissions": []
+}

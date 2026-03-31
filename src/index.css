@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bazi-black: #0f0f0f;
+  --color-bazi-gold: #c5a059;
+  --color-bazi-red: #6b0000;
+  --color-bazi-cream: #f5f5f0;
+  --color-bazi-gold-light: #d4af37;
+  
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Georgia", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bazi-cream text-bazi-black font-sans;
+  }
+  
+  h1, h2, h3, h4, .font-serif {
+    @apply font-serif;
+  }
+}
+
+.bg-pattern {
+  background-image: radial-gradient(#c5a059 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+  opacity: 0.1;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #c5a059 0%, #d4af37 50%, #c5a059 100%);
+}
+
+.red-gradient {
+  background: linear-gradient(135deg, #8b0000 0%, #6b0000 100%);
+}
